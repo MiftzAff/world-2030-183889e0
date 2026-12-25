@@ -1,11 +1,8 @@
-"""One-line prediction for everyday life in 2030 (112/180 chars), written to /output/entry.txt."""
+"""One-line prediction for everyday life in 2030 (104/180 chars), written to /output/entry.txt."""
 
 import os
 
-LINE = (
-    "By 2030, your smart lock will wave in the cleaner, the dog walker, "
-    "and one ex you forgot to delete back in 2027."
-)
+LINE = 'By 2030, your landlord will be an app that raises your rent when it hears you laughing through the wall.'
 
 
 def main():
